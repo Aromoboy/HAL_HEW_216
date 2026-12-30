@@ -64,8 +64,11 @@ x86/
 !HEWGame/box2d/
 !HEWGame/box2d/**
 
-### Box2D build の余計なサブ依存は除外
+### Box2D build の余計なサブ依存・一時ログは除外（.lib は維持）
 HEWGame/box2d/build/_deps/enkits-src/
 HEWGame/box2d/build/_deps/glfw-src/
+HEWGame/box2d/**/*.log
+HEWGame/box2d/**/*.tlog
+HEWGame/box2d/**/*.lastbuildstate
 
 !.vsconfig
