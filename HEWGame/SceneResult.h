@@ -44,7 +44,6 @@ namespace SceneSpace
         std::unique_ptr<CameraRig> m_rig;
 
         std::unique_ptr<ResultRenderer> m_resultRenderer;
-        std::unique_ptr<ResultRenderer> m_renderer;
         std::array<std::shared_ptr<Texture2D>, 3> m_menuTextures;
         std::shared_ptr<Texture2D> m_menuSelectNodes;
         std::shared_ptr<Texture2D> m_backTexture;
